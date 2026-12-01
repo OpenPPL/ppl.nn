@@ -103,4 +103,4 @@ If you want to use int8 percision, you should maintain a json file like [sample 
 |:------------------------------------:|:------:|:------------------:|
 | ChannelShuffle                       | 1      | &check;            |
 | Reduce                               | 1      | &check;            |
-| [ShapeOperation](shape_operation.md) | 1      | &check;            |
+| [ShapeOperation](../shape_operation.md) | 1      | &check;            |
