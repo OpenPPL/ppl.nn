@@ -68,4 +68,4 @@ riscv only supports FP16 and FP32 precision on Allwinner D1 device.
 | Op Type                              | Op Set | Linux RISCV |
 |:------------------------------------:|:------:|:-----------:|
 | ChannelShuffle                       | 1      | &check;     |
-| [ShapeOperation](shape_operation.md) | 1      | &check;     |
+| [ShapeOperation](../shape_operation.md) | 1      | &check;     |

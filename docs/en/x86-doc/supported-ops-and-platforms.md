@@ -100,5 +100,5 @@ x86 only supports FP32 precision on AVX512/FMA.
 | Op Type                              | Op Set | Linux/Windows/Darwin X86-64 |
 |:------------------------------------:|:------:|:---------------------------:|
 | ChannelShuffle                       | 1      | &check;                     |
-| [ShapeOperation](shape_operation.md) | 1      | &check;                     |
+| [ShapeOperation](../shape_operation.md) | 1      | &check;                     |
 | Swish                                | 1      | &check;                     |

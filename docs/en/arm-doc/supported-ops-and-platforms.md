@@ -59,4 +59,4 @@ Arm server only supports FP16 and FP32 precision on Aarch64 device.
 |:------------------------------------:|:------:|:-------------:|
 | ChannelShuffle                       | 1      | &check;       |
 | Reorder                              | 1      | &check;       |
-| [ShapeOperation](shape_operation.md) | 1      | &check;       |
+| [ShapeOperation](../shape_operation.md) | 1      | &check;       |
